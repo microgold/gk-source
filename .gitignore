@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+saved_run.json
+.saved_run-*.tmp
+high_scores.txt

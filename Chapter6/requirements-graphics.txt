@@ -1,0 +1,2 @@
+colorama
+pygame>=2.5

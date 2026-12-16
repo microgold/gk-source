@@ -1,0 +1,1 @@
+"""The PyGame front end."""
