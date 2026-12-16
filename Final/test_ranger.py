@@ -121,6 +121,15 @@ class RangerTests(unittest.TestCase):
                 self.assertIn('Backpack: 2/9', output.getvalue())
                 self.assertEqual((hero.gold, hero.arrows), (0, 24))
 
+    def test_full_backpack_names_item_and_leaves_it_on_floor(self):
+        self.hero.inventory.extend(create_item('Health Potion') for _ in range(7))
+        potion = create_item('Health Potion', 1, 1)
+        items = [potion]
+        self.assertFalse(pick_up_item(self.hero, items, self.messages))
+        self.assertEqual(self.messages, ["Your backpack is full. You can't pick up Health Potion."])
+        self.assertEqual(items, [potion])
+        self.assertEqual((potion.x, potion.y), (1, 1))
+
     def test_quiver(self):
         self.hero.inventory.extend(create_item('Health Potion') for _ in range(7))
         store = Store(1, 1, 1)

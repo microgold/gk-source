@@ -90,7 +90,7 @@ class Store:
             messages.append(f"You need {entry['price']} gold; you have {player.gold}.")
             return False
         item = create_item(entry['name'], magic_bonus=entry['magic_bonus'])
-        if not receive_item(player, item, messages):
+        if not receive_item(player, item, messages, buying=True):
             return False
         player.gold -= entry['price']
         if entry['quantity'] is not None:

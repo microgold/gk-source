@@ -6,13 +6,14 @@ from ..progression import stat_modifier
 from .catalog import ITEM_DESCRIPTIONS
 
 
-def receive_item(player, item, messages):
+def receive_item(player, item, messages, *, buying=False):
     if item.base_name == '12 Arrows':
         player.arrows += 12
         messages.append(f"You now have {player.arrows} arrows.")
         return True
     if len(player.inventory) >= INVENTORY_CAPACITY:
-        messages.append("Your backpack is full.")
+        action = "buy" if buying else "pick up"
+        messages.append(f"Your backpack is full. You can't {action} {item.name}.")
         return False
     item.x = item.y = None
     player.inventory.append(item)
