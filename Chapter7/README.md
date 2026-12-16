@@ -7,7 +7,7 @@ python -m pip install -r requirements-graphics.txt
 python rogue.py --graphics
 ```
 
-Use `python rogue.py` for terminal play. Press **q** to save and quit.
+Use `python rogue.py` for terminal play. Press **q**, then **y** to save and quit.
 
 Run `python preview_throne.py` for a terminal preview of floor 5 without touching your run. Edit `deeper_down/world/throne.txt` to redesign it. Changes apply when the floor is first built.
 

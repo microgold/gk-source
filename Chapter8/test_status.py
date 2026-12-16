@@ -144,7 +144,7 @@ class StatusTests(unittest.TestCase):
         self.hero.poison_turns = 3
         with patch.object(game, 'save_run'), patch.object(game, 'monster_phase') as phase, \
                 patch.object(screen, 'clear_screen'), redirect_stdout(io.StringIO()), \
-                patch.object(screen, 'get_key', side_effect='i\x1bz\x1b.q'):
+                patch.object(screen, 'get_key', side_effect='i\x1bz\x1bqn.qy'):
             game.game_loop(run)
         self.assertEqual(phase.call_count, 1)
         self.assertEqual(self.hero.poison_turns, 2)

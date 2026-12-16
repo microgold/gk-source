@@ -50,14 +50,14 @@ class VictoryTests(unittest.TestCase):
 
     def test_v_no_longer_finishes(self):
         self.defeat_king()
-        self.play('vq')
+        self.play('vqy')
         self.assertTrue(self.save.exists())
         self.assertFalse(self.scores.exists())
 
     def test_walk_out_after_reloading(self):
         self.defeat_king()
         self.hero.x, self.hero.y = 20, 5
-        self.play('wwwwq')
+        self.play('wwwwqy')
         self.assertFalse(self.scores.exists())
         self.run = load_run()
         player = self.run.player

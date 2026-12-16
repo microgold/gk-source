@@ -9,4 +9,4 @@ python -m pip install -r requirements-graphics.txt
 python rogue.py --graphics
 ```
 
-For terminal play, run `python rogue.py`. Press `q` during a run to save and quit. The default save and high scores stay in this folder.
+For terminal play, run `python rogue.py`. Press `q`, then `y` to save and quit. The default save and high scores stay in this folder.

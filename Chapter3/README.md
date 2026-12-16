@@ -7,7 +7,7 @@ python -m pip install -r requirements-graphics.txt
 python rogue.py --graphics
 ```
 
-Run `python rogue.py` for the terminal. Press **q** to save and quit. To run all tests, use `python -m unittest`.
+Run `python rogue.py` for the terminal. Press **q**, then **y** to save and quit. To run all tests, use `python -m unittest`.
 
 - Most enemies search for five turns after losing sight of you. Skeletons search for up to sixteen. Turning a corner can still shake a pursuer.
 - Goblins try to retreat at one-third health or below. Goblin Archers with arrows can back up at distance two and fight in melee at distance one. After a voluntary retreat, each monster must wait two actions before retreating again. Magical fear bypasses that limit.

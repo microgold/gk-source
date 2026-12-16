@@ -56,7 +56,7 @@ To work through Chapter 3, for example, start from a copy of `Chapter2` and use 
 
 Each folder keeps its own `saved_run.json` and `high_scores.txt` beside `rogue.py`. Most chapters change what goes into the save, so a run saved in one folder usually won't load in the next. Start a new character when you move to a new chapter.
 
-Press **q** during a run to save and quit. Death or victory removes the save. To keep a save somewhere else, pass its location.
+Press **q**, then **y** to save and quit. Any other key at the prompt keeps you in the game without spending a turn. Death or victory removes the save. To keep a save somewhere else, pass its location.
 
 ```bash
 python rogue.py --graphics --save my_run.json

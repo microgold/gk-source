@@ -7,7 +7,7 @@ python -m pip install -r requirements-graphics.txt
 python rogue.py --graphics
 ```
 
-Run `python rogue.py` for terminal play. Press **q** to save and quit.
+Run `python rogue.py` for terminal play. Press **q**, then **y** to save and quit.
 
 - Giant Spiders (`S`) can appear from floor 2. A bite that hits and leaves you alive starts or refreshes three turns of poison. You lose 1 HP after each completed action. Escape from a menu costs nothing.
 - Antidotes (`!`) cost 5 gold at either shop and can appear as loot. Use **i**, the item number, then **u**. A cure takes effect before poison damage.

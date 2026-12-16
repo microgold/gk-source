@@ -179,6 +179,10 @@ def game_loop(run):
             move = get_player_input()
         previous_position = (player.x, player.y)
         if move == 'quit':
+            screen.clear_screen()
+            print('Save and quit? Press Y to quit or any other key to keep playing.')
+            if screen.get_key() != 'y':
+                continue
             try:
                 save_run(run)
             except SaveError as exc:
