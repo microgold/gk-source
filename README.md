@@ -1,6 +1,6 @@
 # The Deeper Down: Source Code for Book III
 
-This is the source code for *Build Your Own RPG Dungeon Crawler in Python III* by Mike Gold. Every folder holds a complete, playable copy of the game as it stands at that point in the book.
+This is the source code for *Build Your Own RPG Dungeon Crawler in Python III* by Mike Gold. Each numbered chapter folder holds a complete, playable copy of the game as it stands at that point in the book.
 
 ## What You Need
 
@@ -18,10 +18,10 @@ python -m pip install -r requirements-graphics.txt
 
 ## Play the Finished Game
 
-Open `Chapter8` and run either version.
+Open `Final` for the latest game. It starts as an independent copy of `Chapter8`, so we can add features here while keeping `Chapter8` as the version in the book.
 
 ```bash
-cd Chapter8
+cd Final
 python rogue.py --graphics
 python rogue.py
 ```
@@ -41,6 +41,7 @@ The first command opens the Pygame window. The second plays in the terminal. Def
 | `Chapter6` | Long Live the Goblin King | Grubnak, his phases and his smash attack. |
 | `Chapter7` | The Boss Floor | The throne room on floor 5, drawn in a text file. |
 | `Chapter8` | Winning the Game | The exit, the victory screen and the Hall of Heroes. |
+| `Final` | Latest playable version | Future changes build on the complete Chapter 8 game. |
 
 Each chapter in the book ends with a "Files Changed in This Chapter" table that lists exactly what differs from the previous folder.
 
